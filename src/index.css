@@ -1,0 +1,52 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #030614;
+  color: #fef6e4;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.font-script {
+  font-family: 'Great Vibes', 'Cormorant Garamond', cursive;
+}
+
+.font-serif-cinematic {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-ui {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@keyframes gentlePulse {
+  0%, 100% {
+    opacity: 0.72;
+    transform: translateY(0px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-2px);
+  }
+}
+
+.animate-gentle-pulse {
+  animation: gentlePulse 2.8s ease-in-out infinite;
+}
+
+/* Cinematic letterbox & optical telescope overlays */
+.vignette-soft {
+  background: radial-gradient(circle at center, transparent 52%, rgba(2, 5, 16, 0.72) 100%);
+}
